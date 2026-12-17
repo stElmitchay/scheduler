@@ -270,10 +270,10 @@ export function OpportunityForm({
 
   const applyFields = (
     <>
-      <p className={hasApplicationRoute ? "form-hint ok" : "form-hint"}>
+      <p className="form-hint">
         {hasApplicationRoute
-          ? "There is a way to apply, so this can be published."
-          : "Fill at least one of these. A draft saves without them, but it cannot be published."}
+          ? "There is a way to apply."
+          : "Optional. Add a link, instructions, or a contact if people should apply directly."}
       </p>
       <label className="form-field wizard-field">
         <span>Application link</span>
@@ -566,7 +566,7 @@ export function OpportunityForm({
                 <p className={hasApplicationRoute ? "form-hint ok" : "form-hint"}>
                   {hasApplicationRoute
                     ? "Ready to publish once saved."
-                    : "This saves as a draft, but needs a link, instructions or a contact before it can be published."}
+                    : "No apply link or contact added. You can still publish this as-is."}
                 </p>
               </fieldset>
             </>

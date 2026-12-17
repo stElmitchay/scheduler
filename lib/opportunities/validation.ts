@@ -53,22 +53,7 @@ export function validateOpportunityDraft(
 export function validateOpportunityPublish(
   input: OpportunityInput,
 ): ValidationResult {
-  const draft = validateOpportunityDraft(input);
-
-  if (!draft.ok) return draft;
-
-  if (
-    !present(input.applicationLink) &&
-    !present(input.applicationInstructions) &&
-    !present(input.organisationContact)
-  ) {
-    return {
-      ok: false,
-      message: "Add an application link, application instructions, or organisation contact before publishing.",
-    };
-  }
-
-  return { ok: true };
+  return validateOpportunityDraft(input);
 }
 
 export function validateWhatsappNumber(value: string): ValidationResult {
